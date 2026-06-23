@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MZ Happy Hours Pricelist</title>
+    <title>MZ POS Product Sorting</title>
 </head>
 <body style="margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; line-height: 1.6; color: #2D3748; background-color: #ffffff;">
 
@@ -12,10 +12,10 @@
     <!-- ===================================================== Header -->
     <div style="background-color: #ffffff; padding: 40px 0 20px; text-align: center; border-bottom: 1px solid #e5e7eb;">
         <h1 style="font-size: 28px; font-weight: 600; color: #0a1f44; margin: 0 0 10px; line-height: 1.3;">
-            MZ <span style="color: #d4af37;">Happy Hours</span> Pricelist
+            MZ <span style="color: #d4af37;">POS Product Sorting</span>
         </h1>
         <p style="font-size: 18px; color: #0a1f44; font-weight: 600; margin: 0 0 30px;">
-            Recurring daily time windows for Odoo pricelist rules &mdash; backend to Point of Sale.
+            Sort products by name or price directly from the POS product screen &mdash; no configuration needed.
         </p>
         <div style="display: inline-block; background-color: #f6f7fb; padding: 10px 20px; border-radius: 999px; margin: 0 0 10px;">
             <span style="font-size: 13px; color: #0a1f44; font-weight: 600;">Version: 19.0.1.0.0</span>
@@ -27,68 +27,72 @@
         <div style="margin-top: 16px;">
             <span style="display: inline-block; background-color: #fff8e6; border: 1px solid #d4af37; color: #b8902a; padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; margin: 4px;">Odoo 19 Ready</span>
             <span style="display: inline-block; background-color: #fff8e6; border: 1px solid #d4af37; color: #b8902a; padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; margin: 4px;">POS Compatible</span>
-            <span style="display: inline-block; background-color: #fff8e6; border: 1px solid #d4af37; color: #b8902a; padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; margin: 4px;">Timezone Aware</span>
+            <span style="display: inline-block; background-color: #fff8e6; border: 1px solid #d4af37; color: #b8902a; padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; margin: 4px;">No Setup Required</span>
         </div>
     </div>
 
     <!-- ===================================================== Hero -->
     <div style="padding: 0; margin: 40px 0;">
         <p style="font-size: 18px; color: #2D3748; text-align: left; margin: 0 auto 30px; line-height: 1.7;">
-            Add recurring daily time windows to any Odoo pricelist rule. Define a
-            <strong>Happy Hours Start</strong> and <strong>Happy Hours End</strong>
-            and the rule only applies during that window every day &mdash; in the
-            backend and in the Point of Sale.
+            Add a dedicated sort dropdown to the POS product screen search bar. Cashiers can instantly
+            reorder products by <strong>Default</strong>, <strong>Name (A-Z)</strong>,
+            <strong>Name (Z-A)</strong>, <strong>Price (Low-High)</strong>, or
+            <strong>Price (High-Low)</strong> &mdash; right from the POS interface.
         </p>
         <div style="background-color: #0a1f44; border-radius: 16px; padding: 40px; margin: 30px 0; text-align: center;">
             <p style="font-size: 20px; font-weight: 700; color: #d4af37; margin: 0 0 10px;">
-                &#9201; Daily happy hours. Every day. Automatically.
+                &#9881; Sort any product list. Instantly.
             </p>
             <p style="font-size: 15px; color: #c6cee0; margin: 0; line-height: 1.7;">
-                Supports overnight windows (22:00 &rarr; 02:00), user timezone,
-                and falls back to the next matching rule when outside the window.
+                Works with both category-grouped and flat product views. The sort order updates
+                reactively as soon as you select a new option.
             </p>
         </div>
     </div>
 
     <!-- ===================================================== Overview -->
-    <h2 style="font-size: 32px; font-weight: 700; color: #0a1f44; margin: 60px 0 30px;">What is <span style="color: #d4af37;">MZ Happy Hours Pricelist</span>?</h2>
+    <h2 style="font-size: 32px; font-weight: 700; color: #0a1f44; margin: 60px 0 30px;">What is <span style="color: #d4af37;">MZ POS Product Sorting</span>?</h2>
     <p style="font-size: 16px; color: #2D3748; line-height: 1.8; margin-bottom: 30px; margin-top: 0;">
-        Odoo's built-in pricelists let you set date validity periods, but not
-        <strong>recurring daily</strong> time windows. This module adds two simple
-        fields &mdash; <em>Happy Hours Start</em> and <em>Happy Hours End</em> &mdash;
-        to every pricelist item. A rule outside its time window is skipped and the
-        next matching rule applies, just like an expired date validity period.
+        Odoo's built-in POS product screen displays products in a fixed order &mdash; by favorites,
+        sequence, and name. When cashiers need to find a specific product quickly or compare prices,
+        scrolling through an unsorted grid slows everything down.
+    </p>
+    <p style="font-size: 16px; color: #2D3748; line-height: 1.8; margin-bottom: 30px; margin-top: 0;">
+        This module adds a sort dropdown next to the search bar in the POS product screen header.
+        Cashiers can switch between five sorting modes with a single click, and the product grid
+        reorders instantly. No configuration, no extra screens &mdash; just install and use.
     </p>
 
     <div style="display: table; width: 100%; margin: 40px 0;">
         <div style="display: table-row;">
             <div style="display: table-cell; width: 50%; padding-right: 15px; vertical-align: top;">
                 <p style="font-size: 16px; color: #2D3748; line-height: 1.8; margin-bottom: 18px; margin-top: 0;">
-                    Perfect for bars, restaurants, retail stores, or any business
-                    where pricing changes depending on the time of day.
+                    Perfect for busy retail environments, restaurants, or any POS
+                    where cashiers need to quickly locate products or compare prices.
                 </p>
                 <ul style="color: #2D3748; line-height: 1.8; margin: 0; padding-left: 20px; font-size: 15px;">
-                    <li>No need to duplicate rules every day.</li>
-                    <li>Overnight windows wrap past midnight.</li>
-                    <li>Respects the user's configured timezone.</li>
-                    <li>Leave both fields empty to keep the rule always active.</li>
-                    <li>Works in backend and POS, identically.</li>
+                    <li>No configuration required &mdash; works out of the box.</li>
+                    <li>Pure front-end addon &mdash; no backend models or fields.</li>
+                    <li>Reactive sorting with instant grid updates.</li>
+                    <li>Matches the native POS search bar styling.</li>
+                    <li>Compatible with category-grouped and flat product views.</li>
+                    <li>Keeps the default sort order when not sorting.</li>
                 </ul>
             </div>
             <div style="display: table-cell; width: 50%; padding-left: 15px; vertical-align: top;">
                 <div style="background-color: #0a1f44; color: #ffffff; border-radius: 16px; padding: 28px;">
                     <h3 style="font-size: 18px; color: #d4af37; margin: 0 0 18px;">The problem, solved</h3>
                     <div style="border-top: 1px solid rgba(255,255,255,0.1); padding: 10px 0; font-size: 14px; color: #c6cee0;">
-                        &#10003; Recurring windows, configured once
+                        &#10003; Sort by name, ascending or descending
                     </div>
                     <div style="border-top: 1px solid rgba(255,255,255,0.1); padding: 10px 0; font-size: 14px; color: #c6cee0;">
-                        &#10003; Same window repeats 365 days/year
+                        &#10003; Sort by price, low-to-high or high-to-low
                     </div>
                     <div style="border-top: 1px solid rgba(255,255,255,0.1); padding: 10px 0; font-size: 14px; color: #c6cee0;">
-                        &#10003; POS JavaScript patch included
+                        &#10003; Instantly reorder without leaving the POS
                     </div>
                     <div style="border-top: 1px solid rgba(255,255,255,0.1); padding: 10px 0; font-size: 14px; color: #c6cee0;">
-                        &#10003; Native Odoo pricelist semantics
+                        &#10003; Pure JavaScript patch &mdash; no Python models
                     </div>
                 </div>
             </div>
@@ -98,8 +102,8 @@
     <!-- ===================================================== How It Works -->
     <h2 style="font-size: 32px; font-weight: 700; color: #0a1f44; margin: 60px 0 30px;">How It <span style="color: #d4af37;">Works</span></h2>
     <p style="font-size: 16px; color: #2D3748; line-height: 1.8; margin-bottom: 40px; margin-top: 0;">
-        Four simple steps. No extra configuration screen, no new model &mdash;
-        just two new fields on the standard pricelist item form.
+        Simple and intuitive. The sort dropdown integrates directly into the existing POS
+        product screen &mdash; no extra steps needed.
     </p>
 
     <div style="display: table; width: 100%; margin: 40px 0;">
@@ -107,29 +111,29 @@
             <div style="display: table-cell; width: 25%; padding: 0 8px; vertical-align: top;">
                 <div style="background-color: #fff8e6; padding: 25px; border-radius: 16px; text-align: center; height: 190px; box-sizing: border-box; border: 1px solid #f0d78c;">
                     <div style="background-color: #0a1f44; color: #d4af37; width: 40px; height: 40px; border-radius: 50%; line-height: 40px; font-weight: 700; margin: 0 auto 15px;">1</div>
-                    <h4 style="font-size: 15px; font-weight: 600; color: #0a1f44; margin: 0 0 8px;">Open a Pricelist Item</h4>
-                    <p style="font-size: 13px; color: #2D3748; line-height: 1.5; margin: 0;">Go to Sales/Point Of Sale &rarr; Pricelists and open any rule.</p>
+                    <h4 style="font-size: 15px; font-weight: 600; color: #0a1f44; margin: 0 0 8px;">Open the POS</h4>
+                    <p style="font-size: 13px; color: #2D3748; line-height: 1.5; margin: 0;">Start a Point of Sale session and navigate to the product screen.</p>
                 </div>
             </div>
             <div style="display: table-cell; width: 25%; padding: 0 8px; vertical-align: top;">
                 <div style="background-color: #fff8e6; padding: 25px; border-radius: 16px; text-align: center; height: 190px; box-sizing: border-box; border: 1px solid #f0d78c;">
                     <div style="background-color: #0a1f44; color: #d4af37; width: 40px; height: 40px; border-radius: 50%; line-height: 40px; font-weight: 700; margin: 0 auto 15px;">2</div>
-                    <h4 style="font-size: 15px; font-weight: 600; color: #0a1f44; margin: 0 0 8px;">Set the Window</h4>
-                    <p style="font-size: 13px; color: #2D3748; line-height: 1.5; margin: 0;">Enter Happy Hours Start and End with the float-time widget.</p>
+                    <h4 style="font-size: 15px; font-weight: 600; color: #0a1f44; margin: 0 0 8px;">Click the Sort Bar</h4>
+                    <p style="font-size: 13px; color: #2D3748; line-height: 1.5; margin: 0;">Find the sort dropdown next to the search bar in the screen header.</p>
                 </div>
             </div>
             <div style="display: table-cell; width: 25%; padding: 0 8px; vertical-align: top;">
                 <div style="background-color: #fff8e6; padding: 25px; border-radius: 16px; text-align: center; height: 190px; box-sizing: border-box; border: 1px solid #f0d78c;">
                     <div style="background-color: #0a1f44; color: #d4af37; width: 40px; height: 40px; border-radius: 50%; line-height: 40px; font-weight: 700; margin: 0 auto 15px;">3</div>
-                    <h4 style="font-size: 15px; font-weight: 600; color: #0a1f44; margin: 0 0 8px;">(Optional) Leave Empty</h4>
-                    <p style="font-size: 13px; color: #2D3748; line-height: 1.5; margin: 0;">Empty fields mean the rule is always active.</p>
+                    <h4 style="font-size: 15px; font-weight: 600; color: #0a1f44; margin: 0 0 8px;">Choose a Sort Mode</h4>
+                    <p style="font-size: 13px; color: #2D3748; line-height: 1.5; margin: 0;">Select Default, Name (A-Z), Name (Z-A), Price (Low-High), or Price (High-Low).</p>
                 </div>
             </div>
             <div style="display: table-cell; width: 25%; padding: 0 8px; vertical-align: top;">
                 <div style="background-color: #fff8e6; padding: 25px; border-radius: 16px; text-align: center; height: 190px; box-sizing: border-box; border: 1px solid #f0d78c;">
                     <div style="background-color: #0a1f44; color: #d4af37; width: 40px; height: 40px; border-radius: 50%; line-height: 40px; font-weight: 700; margin: 0 auto 15px;">4</div>
-                    <h4 style="font-size: 15px; font-weight: 600; color: #0a1f44; margin: 0 0 8px;">It Just Works</h4>
-                    <p style="font-size: 13px; color: #2D3748; line-height: 1.5; margin: 0;">Rules outside the window are skipped; the next rule applies.</p>
+                    <h4 style="font-size: 15px; font-weight: 600; color: #0a1f44; margin: 0 0 8px;">Products Reorder Instantly</h4>
+                    <p style="font-size: 13px; color: #2D3748; line-height: 1.5; margin: 0;">The product grid updates reactively with no page reload.</p>
                 </div>
             </div>
         </div>
@@ -155,97 +159,61 @@
 
     <div style="margin: 0 auto 60px; max-width: 760px; text-align: center;">
         <h3 style="font-size: 22px; font-weight: 700; color: #0a1f44; margin: 0 0 10px;">
-            <span style="color: #d4af37;">&#128194;</span> Pricelist Item &mdash; Happy Hours Fields
+            Sort Bar In Product Screen
         </h3>
         <p style="font-size: 15px; color: #2D3748; line-height: 1.7; margin: 0 auto 24px; max-width: 680px;">
-            Choose <em>Happy Hours Start</em> & <em>Happy Hours End</em> through the pricelist item.
+            In <em>POS Frontend</em> in <em>Product Screen</em> find the sort dropdown next to the search bar with default odoo filter.
         </p>
         <div style="background-color: #ffffff; border-radius: 16px; padding: 14px; border: 1px solid #e2e8f0;">
-            <img src="Screenshots/image.png" alt="Pricelist item form showing Happy Hours Start and End fields" style="width: 100%; height: auto; display: block; border-radius: 8px;">
+            <img src="Screenshots/image.png" alt="Sort Bar Dropdown" style="width: 100%; height: auto; display: block; border-radius: 8px;">
         </div>
     </div>
 
     <div style="margin: 0 auto 60px; max-width: 760px; text-align: center;">
         <h3 style="font-size: 22px; font-weight: 700; color: #0a1f44; margin: 0 0 10px;">
-            Product Real Sales Price
+            Name (A-Z)
         </h3>
         <p style="font-size: 15px; color: #2D3748; line-height: 1.7; margin: 0 auto 24px; max-width: 680px;">
-            Product <em>Apple Pie</em> has a sales price of <em><strong>12$</strong></em> without pricelist
+            Sort Products By <em><strong>Name</strong></em> <em>Ascendingly</em>.
         </p>
         <div style="background-color: #ffffff; border-radius: 16px; padding: 14px; border: 1px solid #e2e8f0;">
-            <img src="Screenshots/image2.png" alt="Overnight happy-hours window configuration" style="width: 100%; height: auto; display: block; border-radius: 8px;">
+            <img src="Screenshots/image2.png" alt="Name (A-Z)" style="width: 100%; height: auto; display: block; border-radius: 8px;">
         </div>
     </div>
 
     <div style="margin: 0 auto 60px; max-width: 760px; text-align: center;">
         <h3 style="font-size: 22px; font-weight: 700; color: #0a1f44; margin: 0 0 10px;">
-            Add Pricelist To POS
+            Name (Z-A)
         </h3>
         <p style="font-size: 15px; color: #2D3748; line-height: 1.7; margin: 0 auto 24px; max-width: 680px;">
-            Go To <strong>POS > Configuration > Settings</strong> and enable <em>Flexible Pricelists</em> and add you pricelist.
+            Sort Products By <em><strong>Name</strong></em> <em>Descendingly</em>.
         </p>
         <div style="background-color: #ffffff; border-radius: 16px; padding: 14px; border: 1px solid #e2e8f0;">
-            <img src="Screenshots/image3.png" alt="Point of Sale showing happy-hours pricing" style="width: 100%; height: auto; display: block; border-radius: 8px;">
+            <img src="Screenshots/image3.png" alt="Name (Z-A)" style="width: 100%; height: auto; display: block; border-radius: 8px;">
         </div>
     </div>
 
     <div style="margin: 0 auto 60px; max-width: 760px; text-align: center;">
         <h3 style="font-size: 22px; font-weight: 700; color: #0a1f44; margin: 0 0 10px;">
-            In POS Session
+            Price ($-$$$)
         </h3>
         <p style="font-size: 15px; color: #2D3748; line-height: 1.7; margin: 0 auto 24px; max-width: 680px;">
-            Open the <em>POS Session</em> containing the product and selet it withing the time of the <em>Happy Hours</em> and notice it's <strong>50$</strong> as in the pricelist.
+            Sort Products By <em><strong>Price</strong></em> <em>Ascendingly</em>.
         </p>
         <div style="background-color: #ffffff; border-radius: 16px; padding: 14px; border: 1px solid #e2e8f0;">
-            <img src="Screenshots/image4.png" alt="Point of Sale showing happy-hours pricing" style="width: 100%; height: auto; display: block; border-radius: 8px;">
+            <img src="Screenshots/image4.png" alt="Price ($-$$$)" style="width: 100%; height: auto; display: block; border-radius: 8px;">
         </div>
     </div>
 
     <div style="margin: 0 auto 60px; max-width: 760px; text-align: center;">
         <h3 style="font-size: 22px; font-weight: 700; color: #0a1f44; margin: 0 0 10px;">
-            In Sales Order/Quotation
+            Price ($$$-$)
         </h3>
         <p style="font-size: 15px; color: #2D3748; line-height: 1.7; margin: 0 auto 24px; max-width: 680px;">
-            Choose the product in <em>Sales Order/Quotation</em> within the time of the <em>Happy Hours</em> and notice it's <strong>50$</strong> as in the pricelist.
+            Sort Products By <em><strong>Price</strong></em> <em>Descendingly</em>.
         </p>
         <div style="background-color: #ffffff; border-radius: 16px; padding: 14px; border: 1px solid #e2e8f0;">
-            <img src="Screenshots/image5.png" alt="Point of Sale showing happy-hours pricing" style="width: 100%; height: auto; display: block; border-radius: 8px;">
-        </div>
-    </div>
-
-    <div style="margin: 0 auto 60px; max-width: 760px; text-align: center;">
-        <h3 style="font-size: 22px; font-weight: 700; color: #0a1f44; margin: 0 0 10px;">
-            Change Happy Hours Duration
-        </h3>
-        <p style="font-size: 15px; color: #2D3748; line-height: 1.7; margin: 0 auto 24px; max-width: 680px;">
-            Change Happy Hours to a different time
-        </p>
-        <div style="background-color: #ffffff; border-radius: 16px; padding: 14px; border: 1px solid #e2e8f0;">
-            <img src="Screenshots/image6.png" alt="Point of Sale showing happy-hours pricing" style="width: 100%; height: auto; display: block; border-radius: 8px;">
-        </div>
-    </div>
-
-    <div style="margin: 0 auto 60px; max-width: 760px; text-align: center;">
-        <h3 style="font-size: 22px; font-weight: 700; color: #0a1f44; margin: 0 0 10px;">
-            In POS Session
-        </h3>
-        <p style="font-size: 15px; color: #2D3748; line-height: 1.7; margin: 0 auto 24px; max-width: 680px;">
-            Notice the price of the product In <em>POS Session</em> returns to the product <em>Sales Price</em>.
-        </p>
-        <div style="background-color: #ffffff; border-radius: 16px; padding: 14px; border: 1px solid #e2e8f0;">
-            <img src="Screenshots/image7.png" alt="Point of Sale showing happy-hours pricing" style="width: 100%; height: auto; display: block; border-radius: 8px;">
-        </div>
-    </div>
-
-    <div style="margin: 0 auto 60px; max-width: 760px; text-align: center;">
-        <h3 style="font-size: 22px; font-weight: 700; color: #0a1f44; margin: 0 0 10px;">
-            In Sales Order
-        </h3>
-        <p style="font-size: 15px; color: #2D3748; line-height: 1.7; margin: 0 auto 24px; max-width: 680px;">
-            Notice the price of the product In <em>Sales Order/Qutoation</em> returns to the product <em>Sales Price</em>.
-        </p>
-        <div style="background-color: #ffffff; border-radius: 16px; padding: 14px; border: 1px solid #e2e8f0;">
-            <img src="Screenshots/image8.png" alt="Point of Sale showing happy-hours pricing" style="width: 100%; height: auto; display: block; border-radius: 8px;">
+            <img src="Screenshots/image5.png" alt="Price ($$$-$)" style="width: 100%; height: auto; display: block; border-radius: 8px;">
         </div>
     </div>
 
@@ -268,10 +236,10 @@
             <div style="display: table-cell; width: 50%; padding-left: 15px; vertical-align: top;">
                 <div style="background-color: #f8fafc; padding: 28px; border-radius: 16px; border: 1px solid #e2e8f0;">
                     <h4 style="font-size: 17px; font-weight: 600; color: #0a1f44; margin: 0 0 15px;">What is Extended</h4>
-                    <div style="font-size: 14px; color: #2D3748; line-height: 1.8; border-top: 1px solid #e2e8f0; padding: 8px 0;"><strong>Model:</strong> product.pricelist.item</div>
-                    <div style="font-size: 14px; color: #2D3748; line-height: 1.8; border-top: 1px solid #e2e8f0; padding: 8px 0;"><strong>Fields:</strong> start_hour, end_hour</div>
-                    <div style="font-size: 14px; color: #2D3748; line-height: 1.8; border-top: 1px solid #e2e8f0; padding: 8px 0;"><strong>POS asset:</strong> product_pricelist.js</div>
-                    <div style="font-size: 14px; color: #2D3748; line-height: 1.8; border-top: 1px solid #e2e8f0; padding: 8px 0;"><strong>Key methods:</strong> _is_in_happy_hours, _is_applicable_for, findBestRule</div>
+                    <div style="font-size: 14px; color: #2D3748; line-height: 1.8; border-top: 1px solid #e2e8f0; padding: 8px 0;"><strong>Component:</strong> Navbar (search bar area)</div>
+                    <div style="font-size: 14px; color: #2D3748; line-height: 1.8; border-top: 1px solid #e2e8f0; padding: 8px 0;"><strong>Service:</strong> PosStore (sorting logic)</div>
+                    <div style="font-size: 14px; color: #2D3748; line-height: 1.8; border-top: 1px solid #e2e8f0; padding: 8px 0;"><strong>POS asset:</strong> product_screen.js, navbar.xml</div>
+                    <div style="font-size: 14px; color: #2D3748; line-height: 1.8; border-top: 1px solid #e2e8f0; padding: 8px 0;"><strong>Key method:</strong> orderProductBySequenceAndFav</div>
                 </div>
             </div>
         </div>
@@ -280,7 +248,7 @@
     <!-- ===================================================== Features -->
     <h2 style="font-size: 32px; font-weight: 700; color: #0a1f44; margin: 60px 0 30px;">Features</h2>
     <p style="font-size: 16px; color: #2D3748; line-height: 1.8; margin-bottom: 30px; margin-top: 0;">
-        A quick overview of everything MZ Happy Hours Pricelist brings to your Odoo setup.
+        A quick overview of everything MZ POS Product Sorting brings to your Odoo setup.
     </p>
 
     <!--
@@ -294,35 +262,35 @@
     <div style="background-color: #f8fafc; padding: 30px; border-radius: 16px; border: 1px solid #e2e8f0;">
         <div style="margin-bottom: 12px;">
             <span style="color: #d4af37; font-size: 18px; margin-right: 12px; display: inline-block; width: 24px; text-align: center;">&#9733;</span>
-            <span style="font-size: 15px; color: #2D3748; line-height: 1.7;">Recurring daily happy-hours windows on every pricelist item.</span>
+            <span style="font-size: 15px; color: #2D3748; line-height: 1.7;">Five sort modes: Default, Name (A-Z), Name (Z-A), Price (Low-High), Price (High-Low).</span>
         </div>
         <div style="margin-bottom: 12px;">
             <span style="color: #d4af37; font-size: 18px; margin-right: 12px; display: inline-block; width: 24px; text-align: center;">&#9733;</span>
-            <span style="font-size: 15px; color: #2D3748; line-height: 1.7;">Overnight window support that wraps correctly past midnight.</span>
+            <span style="font-size: 15px; color: #2D3748; line-height: 1.7;">Sort dropdown is positioned next to the product search bar for easy access.</span>
         </div>
         <div style="margin-bottom: 12px;">
             <span style="color: #d4af37; font-size: 18px; margin-right: 12px; display: inline-block; width: 24px; text-align: center;">&#9733;</span>
-            <span style="font-size: 15px; color: #2D3748; line-height: 1.7;">Works in both the Odoo backend and the Point of Sale.</span>
+            <span style="font-size: 15px; color: #2D3748; line-height: 1.7;">Visually matches the native search bar styling for a seamless experience.</span>
         </div>
         <div style="margin-bottom: 12px;">
             <span style="color: #d4af37; font-size: 18px; margin-right: 12px; display: inline-block; width: 24px; text-align: center;">&#9733;</span>
-            <span style="font-size: 15px; color: #2D3748; line-height: 1.7;">Timezone-aware evaluation using the user's configured timezone.</span>
+            <span style="font-size: 15px; color: #2D3748; line-height: 1.7;">Reactive sorting &mdash; the product grid updates instantly on selection change.</span>
         </div>
         <div style="margin-bottom: 12px;">
             <span style="color: #d4af37; font-size: 18px; margin-right: 12px; display: inline-block; width: 24px; text-align: center;">&#9733;</span>
-            <span style="font-size: 15px; color: #2D3748; line-height: 1.7;">Backward compatible: empty hours keep rules always active.</span>
+            <span style="font-size: 15px; color: #2D3748; line-height: 1.7;">Works with both category-grouped and flat (ungrouped) product views.</span>
         </div>
         <div style="margin-bottom: 12px;">
             <span style="color: #d4af37; font-size: 18px; margin-right: 12px; display: inline-block; width: 24px; text-align: center;">&#9733;</span>
-            <span style="font-size: 15px; color: #2D3748; line-height: 1.7;">Follows native Odoo pricelist fall-through semantics.</span>
+            <span style="font-size: 15px; color: #2D3748; line-height: 1.7;">Default mode preserves the original POS sort order (favorites, sequence, name).</span>
         </div>
         <div style="margin-bottom: 12px;">
             <span style="color: #d4af37; font-size: 18px; margin-right: 12px; display: inline-block; width: 24px; text-align: center;">&#9733;</span>
-            <span style="font-size: 15px; color: #2D3748; line-height: 1.7;">Simple float-time input fields below the Validity Period.</span>
+            <span style="font-size: 15px; color: #2D3748; line-height: 1.7;">No configuration required &mdash; install the module and start sorting immediately.</span>
         </div>
         <div style="margin-bottom: 12px;">
             <span style="color: #d4af37; font-size: 18px; margin-right: 12px; display: inline-block; width: 24px; text-align: center;">&#9733;</span>
-            <span style="font-size: 15px; color: #2D3748; line-height: 1.7;">No extra configuration screens or new models required.</span>
+            <span style="font-size: 15px; color: #2D3748; line-height: 1.7;">Pure front-end extension &mdash; no backend models, fields, or server logic.</span>
         </div>
 
         <!-- Add more feature items above this comment -->
@@ -330,9 +298,9 @@
 
     <!-- ===================================================== Footer CTA -->
     <div style="border: 2px solid #0a1f44; color: #2D3748; padding: 40px; border-radius: 16px; text-align: center; margin: 60px 0 40px;">
-        <h2 style="font-size: 24px; font-weight: 700; margin: 0 0 14px; color: #0a1f44;">Ready to bring happy hours to your pricelists?</h2>
+        <h2 style="font-size: 24px; font-weight: 700; margin: 0 0 14px; color: #0a1f44;">Ready to speed up your POS product search?</h2>
         <p style="font-size: 16px; line-height: 1.7; margin: 0 0 20px;">
-            Install MZ Happy Hours Pricelist and start using recurring daily time windows today.
+            Install MZ POS Product Sorting and give your cashiers instant control over product order.
         </p>
         <p style="font-size: 14px; margin: 0; color: #5a6881;">
             For support, contact <a href="mailto:moazelbahr@gmail.com" style="color: #b8902a; font-weight: 600;">moazelbahr@gmail.com</a>.
