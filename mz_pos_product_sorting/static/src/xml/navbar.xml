@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <templates id="template" xml:space="preserve">
-    <t t-name="mz_pos_product_sorting.Navbar" t-inherit="point_of_sale.Navbar" t-inherit-mode="extension">
+    <t t-name="mz_pos_product_sorting.ProductsWidget" t-inherit="point_of_sale.ProductsWidget" t-inherit-mode="extension">
         <xpath expr="//Input[@tModel=&quot;[pos, 'searchProductWord']&quot;]" position="before">
-            <div t-if="pos.showSearchButton()" style="flex-shrink: 0;">
+            <div style="flex-shrink: 0;">
                 <div class="input-group">
                     <div class="form-control form-control-lg input-container d-flex align-items-center bg-view py-0" style="gap: 4px; cursor: pointer;">
                         <i class="fa fa-sort-amount-asc" aria-hidden="true"/>
