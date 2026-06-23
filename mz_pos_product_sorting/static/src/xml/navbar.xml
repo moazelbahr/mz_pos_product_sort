@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="mz_pos_product_sorting.Navbar" t-inherit="point_of_sale.Navbar" t-inherit-mode="extension">
+        <xpath expr="//Input[@tModel=&quot;[pos, 'searchProductWord']&quot;]" position="before">
+            <div t-if="pos.showSearchButton()" style="flex-shrink: 0;">
+                <div class="input-group">
+                    <div class="form-control form-control-lg input-container d-flex align-items-center bg-view py-0" style="gap: 4px; cursor: pointer;">
+                        <i class="fa fa-sort-amount-asc" aria-hidden="true"/>
+                        <select t-model="pos.sortProductBy" class="o_input border-0 bg-transparent text-body" style="min-width: 110px; cursor: pointer; outline: none;">
+                            <option value="default">Default</option>
+                            <option value="name_asc">Name (A-Z)</option>
+                            <option value="name_desc">Name (Z-A)</option>
+                            <option value="price_asc">Price ($-$$$)</option>
+                            <option value="price_desc">Price ($$$-$)</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </xpath>
+    </t>
+</templates>
